@@ -18,7 +18,7 @@
 
 #### **Why topic matters**
 
-- All of the above reading material focuses on the importantance of constant self improvement
+- All of the above reading material focuses on the importance of constant self improvement and understanding in the workplace
     - Deliberate practice is essential to expand knowledge and capabilities
     - Emotional intelligence is needed to maintain a strong working relationship with co-workers
     - Understanding and eliminating bias is essential to ensure all voices are heard and results in a better working environment
