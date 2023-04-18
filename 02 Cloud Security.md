@@ -18,7 +18,7 @@
     - **Bare Metal** - This is the overall venue (complex) where multiple sporting events can take place
     - **Virtual Machines or Instances** - These are the different fields the venue provides where multiple games can be played
     - **Containers** - These are the games played, along with particular rules and necessary supporting equipment
-    - **Functions** - These are individuals player playing the game who needs no additional help or equipment to participate
+    - **Functions** - These are individual players playing the game who need no additional help or equipment to participate
     
 - **What are the control plane and data plane responsible for in container abstraction?**
     - **Control Plane** - Container orchestration layer, responsible for creating, removing, and modifying containers through APIs
