@@ -18,12 +18,23 @@
 #### **Reading Notes - What are CIS benchmarks?**
 
 - **What are three benefits of following CIS Benchmarks?**
-    - 
+    - Robust IT & Cybersecurity community to reach out to in the event you run into issues
+    - Updated regularly, provides clear cut step-by-step guidance
+    - Flexible template capable of incorporating new processes and services
+    - Efficient & sustainable due to ease of deployment
     
 - **What are the seven core categories of CIS Benchmarks?**
-    - 
+    - **Operating systems benchmarks** - 
+    - **Server software benchmarks** - 
+    - **Cloud provider benchmarks** - 
+    - **Mobile device benchmarks** - 
+    - **Network device benchmarks** - 
+    - **Desktop software benchmarks** - 
+    - **Multi-function print device benchmarks** - 
 
 - **How would you convince your manager that applying CIS Benchmarks could fast-track your organization’s compliance?**
+    - CIS benchmarks correlate closely with NIST, PCI DSS, HIPAA, and ISO/EIC 2700 standards, sets org up for compliance success
+    - CIS can provide pre-configured hardening images that can save organization the cost of additional hardware or software
 
 - **Additional Resources**
     - 
