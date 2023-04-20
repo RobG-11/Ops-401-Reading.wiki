@@ -3,17 +3,16 @@
 ### **Reading**
 
 #### [What are CIS benchmarks?](https://www.ibm.com/topics/cis-benchmarks)
-#### [What are CIS benchmarks?](https://www.ibm.com/topics/cis-benchmarks)
-#### [What are CIS benchmarks?](https://www.ibm.com/topics/cis-benchmarks)
-#### [What are CIS benchmarks?](https://www.ibm.com/topics/cis-benchmarks)
 
-### **Video**
+#### [Center for Internet Security](https://www.cisecurity.org/)
 
-#### 
+#### [Basics of the CIS Hardening Guidelines](https://blog.rsisecurity.com/basics-of-the-cis-hardening-guidelines/)
+
+#### [Case Study: How CIS Controls Can Limit the Cascading Failures During an Attack](https://www.sans.org/white-papers/36957/)
 
 #### **Why topic matters**
 
-- 
+- CIS benchmarks are an excellent way to ensure your organization is well on its was to becoming compliant with numerous IT & Cybersecurity standards
 
 #### **Reading Notes - What are CIS benchmarks?**
 
@@ -41,4 +40,4 @@
 
 #### **Things I want to know more about**
 
-- 
+- Which standards do CIS benchmarks most closely emulate?
