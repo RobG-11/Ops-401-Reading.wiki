@@ -1,4 +1,4 @@
-### **Ops 401 Reading 04 - Cyber Risk Analysis**
+### **Ops 401 Reading 04 - Systems Hardening with CIS Standards**
 
 ### **Reading**
 
