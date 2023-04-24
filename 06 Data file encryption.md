@@ -1,4 +1,4 @@
-### **Ops 401 Reading 06 - Data file encryption**
+### **Ops 401 Reading 06 - Data File Encryption**
 
 ### **Reading**
 
