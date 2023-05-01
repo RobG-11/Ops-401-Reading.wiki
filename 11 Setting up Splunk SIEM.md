@@ -2,7 +2,7 @@
 
 ### **Reading**
 
-#### [Is Cybersecurity Automation The Future?)](https://www.forbes.com/sites/forbestechcouncil/2019/08/20/is-cybersecurity-automation-the-future/?sh=57a36bc7589c)
+#### [Is Cybersecurity Automation The Future?](https://www.forbes.com/sites/forbestechcouncil/2019/08/20/is-cybersecurity-automation-the-future/?sh=57a36bc7589c)
 
 #### [Automated Incident Response Explained](https://cybersecurity.att.com/blogs/security-essentials/automated-incident-response-in-action-7-killer-use-cases)
 
