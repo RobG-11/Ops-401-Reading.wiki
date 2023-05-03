@@ -1,29 +1,35 @@
-### **Ops 401 Reading 12 - Log Analysis with Splunk**
+### **Ops 401 Reading 13 - Reconstructing a Cloud Attack with Splunk**
 
 ### **Reading**
 
-#### [What Is a Security Operations Center (SOC)?](https://www.splunk.com/en_us/data-insider/what-is-a-security-operations-center.html)
+#### [What is a reverse proxy?](https://www.cloudflare.com/learning/cdn/glossary/reverse-proxy/)
+
+#### [A Conversation about REST with my brother](https://gist.github.com/brookr/5977550)
+
+#### [Operationalize Ransomware Detections Quickly and Easily with Splunk](https://www.splunk.com/en_us/blog/industries/operationalize-ransomware-detections-quickly-and-easily-with-splunk.html)
 
 #### **Why topic matters**
 
-- SOC Analayst is the first cybersecurity position I want to pursue.
+- As a SOC analyst we will expected to have extensive knowledge and work often with SIEMs like Splunk.
 
-#### **Reading Notes**
+#### **Reading Notes - What is a reverse proxy?**
 
-- **What are three tasks which SOCs often perform?**
-    - **Network Monitoring** - 24/7 monitoring of all network hardware & software
-    - **Incident Response** - ability to immediately react to incidents efficiently
-    - **Forensics & Reporting** - analysis and documentation of incidents to prevent reoccurence
+- **What are the benefits of a forward proxy?**
+    - Ability to avoid regional or organizational browsing restrictions
+    - Can block specfic users or all users from specific sites
+    - Can protect online identity by anonymizing your IP address
 
-- **Explain what a SIEM solution is and how the SOC utilizes it in non-technical terms.**
-    - SIEM is an automated solution to network infrastucture monitoring
-    - SOCs use SIEMs to automate collection & analysis of security data and incident reponse
+- **Explain the differences between a forward and a reverse proxy?**
+    - Forward proxy sits in front of clients in your organization and the web and can filter access to web sites
+    - Reverse proxy sits in front of a web server filtering requests made to the web server by clients
 
-- **How does the typical SOC team structure resemble the structure of an IT Help Desk.**
-    - Similar to an IT help desk, SOCs have different level of expertise (1-4)
-    - SOC I personnel are the lowest level analysts and when they can't resolve the issue they escalate it to SOC II
-    - SOC IV personnel are the most experienced
-
+- **Explain to your manager why your organization might benefit from implementing a reverse proxy?**
+    - **Load balancing** - enables balanced distribution of client access to multiple servers
+    - **Protection from attacks** - eliminates need for web server to provide IP address
+    - **Global server load balancing (GSLB)** - server access is balanced and distributed globally
+    - **Caching** - can cache content increasing overall performance
+    - **SSL encryption** - can increase server efficiency by taking reponsibility for SSL/TLS communications
+    
 #### **Things I want to know more about**
 
-- How can I get a SOC I or II position ASAP?
+- I'd like to learn more about building a reverse proxy
