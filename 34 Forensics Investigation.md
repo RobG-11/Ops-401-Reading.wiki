@@ -15,7 +15,12 @@
     - Forensics is used to identify the root cause of an attack that already took place.
 
 - **What are the six stages of a computer forensics examination?**
-    - 
+    - **Readiness** - Proper training, understand legal, plan for issues, prep equipment
+    - **Evaluation** - Assign roles & resources, get details, identify risks
+    - **Collection** - Interviews, relevant devices obtained
+    - **Analysis** - Evidence and data, document and record
+    - **Presentation** - Summary, mitigation strategies
+    - **Review** - AAR, evaluate process
 
 #### **Things I want to know more about**
 
