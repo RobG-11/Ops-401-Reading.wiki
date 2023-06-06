@@ -19,7 +19,7 @@
     - **DOM-based XSS** - client-side code vulnerability
 
 - **If an attacker successfully exploits a XSS vulnerability, what malicious actions would they be able to perform?**
-    - Attackers can impersonate their victims, steal data, abuse privileges, capture creds, deface website, or additional inject malicous code.
+    - Attackers can impersonate their victims, steal data, abuse privileges, capture creds, deface website, or inject additional malicous code.
 
 - **What are some security controls that can be implemented to prevent XSS attacks?**
     - **Content Security Policy** - restricts resources and framing operations
