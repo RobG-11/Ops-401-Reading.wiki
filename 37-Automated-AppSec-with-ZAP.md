@@ -15,7 +15,7 @@
     - **Attack** - exploit vulnerabilities, gain access, execute payloads
     - **Report** - detailed documentation, attack procedure, mitigation strategies
 
-- **Explain a “main-in-the-middle proxy” in non-technical terms**
+- **Explain a main-in-the-middle proxy in non-technical terms**
     - 
 
 - **What are the 2 spiders available for use in ZAP?**
