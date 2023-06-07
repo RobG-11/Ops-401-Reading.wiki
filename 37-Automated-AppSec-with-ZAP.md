@@ -16,7 +16,11 @@
     - **Report** - detailed documentation, attack process, mitigation strategies
 
 - **Explain a main-in-the-middle proxy in non-technical terms**
+<<<<<<< HEAD:37 Automated AppSec with ZAP.md
     - ZAP acts as a man-in-the-middle proxy by reviewing and at time modifying traffic in transit between a browser and web app.
+=======
+    - 
+>>>>>>> 8a308450b11cf33c605f5700b1811423713df607:37-Automated-AppSec-with-ZAP.md
 
 - **What are the 2 spiders available for use in ZAP? What situations are they best suited for?**
     - **ZAP traditional spider** - examines HTML responses (fast but limited with javascript)
