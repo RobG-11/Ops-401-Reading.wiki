@@ -6,7 +6,7 @@
 
 #### **Why topic matters**
 
-- 
+- Burp suite is a powerful pentesting tool that is prevalent throughout the industry.
 
 #### **Reading Notes**
 
@@ -24,4 +24,4 @@
 
 #### **Things I want to know more about**
 
-- What are some examples of how attackers use burp suite to support an attack?
+- What are some examples of how attackers used burp suite to support real world attacks?
